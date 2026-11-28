@@ -3,7 +3,7 @@
 
 # Template
 /translation.ipynb
-/translation_image_full.ipynb
+/translation_latex_full.ipynb
 
 # Weights
 /translation_decoder.pt
@@ -23,3 +23,4 @@ venv/
 # Summary
 /Summary.md
 /Translation.docx
+/LaTeX.pdf
