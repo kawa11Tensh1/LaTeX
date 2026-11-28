@@ -1,0 +1,25 @@
+# Dataset
+/dataset/
+
+# Template
+/translation.ipynb
+/translation_image_full.ipynb
+
+# Weights
+/translation_decoder.pt
+
+# Python и Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Environment
+.venv/
+venv/
+
+# MacOS
+.DS_Store
+
+# Summary
+/Summary.md
+/Translation.docx
